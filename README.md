@@ -229,6 +229,7 @@ My Coding Activity <img src="https://wakatime.com/static/img/wakatime.svg" width
 | My Wolf App | iOS | [![App Store](https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/my-wolf-app/id6782862582) |
 | Drop Catch | iOS | [![App Store](https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/app/id6805748241) |
 | TransferArc Owner | iOS | [![App Store](https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/app/id6839040493) |
+| Sales Commander | iOS | [![App Store](https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/sales-commander/id6840512986) |
 
 
 ---
