@@ -234,7 +234,6 @@ My Coding Activity <img src="https://wakatime.com/static/img/wakatime.svg" width
 | TransferArc Passenger | iOS | ![App Store](https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white) |
 | Darbiya Suppliers | iOS | ![App Store](https://img.shields.io/badge/App%20Store-000000?style=flat-square&logo=apple&logoColor=white) |
 
-
 ---
 
 ## 🤝 Connect with me
